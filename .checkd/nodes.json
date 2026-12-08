@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "nodes": [
+    {
+      "name": "gatekit",
+      "argv": [
+        "gatekit",
+        "run",
+        "--range",
+        "{base}",
+        "HEAD"
+      ],
+      "inputs": [
+        "."
+      ],
+      "tools": [
+        "git"
+      ],
+      "gate": true,
+      "timeout_s": 300,
+      "fail_rcs": [
+        1
+      ]
+    }
+  ]
+}
