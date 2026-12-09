@@ -1,20 +1,20 @@
-/* Dark only. Colours are the phosphene theme of the site's generated piggy-tokens sheet
+/* Dark only. Colours are the aether theme of the site's generated piggy-tokens sheet
    (piggy/tokens.css, a byte copy of internal/site/web/piggy/tokens.css); TestPaletteMatchesTokens
    fails if these literals drift from it. Nothing here asks the OS for a colour scheme, on purpose. */
 :root {
   color-scheme: dark;
-  --bg: #04080c;
-  --card: #0a141c;
-  --raised: #102230;
-  --border: #173040;
-  --text: #cfe6f2;
-  --text-2: #9fb1ba;
-  --meta: #728d9b;
-  --accent: #36d2e6;
-  --accent-soft: rgba(54, 210, 230, 0.08);
-  --focus: #e6a836;
-  --good: #5fd9a0;
-  --caution: #f07178;
+  --bg: #12100C;
+  --card: #1C1810;
+  --raised: #2A2416;
+  --border: #3A3220;
+  --text: #F7F0E6;
+  --text-2: #b7b2aa;
+  --meta: #998c70;
+  --accent: #F5A623;
+  --accent-soft: rgba(245, 166, 35, 0.10);
+  --focus: #5BC8E8;
+  --good: #b0d84a;
+  --caution: #F2635F;
   --font-display: var(--piggy-font-display);
   --font-body: var(--piggy-font-body);
   --target: var(--piggy-target, 44px);

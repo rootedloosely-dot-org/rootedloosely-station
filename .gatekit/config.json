@@ -1,0 +1,8 @@
+{
+  "off": {
+    "vuln-scan": {
+      "reason": "no package manifest or lockfile in this copy: the TypeScript front end is compiled to web/ and committed, so vuln-scan has nothing to read and fails closed. Remove this entry when the first lockfile is committed.",
+      "since": "2026-12-09"
+    }
+  }
+}

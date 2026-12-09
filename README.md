@@ -86,8 +86,8 @@ The browser click tests live in the main repository, not here: they drive real
 Safari through an internal toolkit. Plain `go test ./...` runs the server tests
 and the answer-formatting tests (`e2e/md_test.mjs`, run with Node).
 
-Theme: carpiggy phosphene, dark only. `web/piggy/tokens.css` is a byte copy of
-the site's generated sheet; `web/station.css` sets `--bg: #04080c` on `:root`.
+Theme: the site's aether palette, dark only. `web/piggy/tokens.css` is a byte copy of
+the site's generated sheet; `web/station.css` sets `--bg: #12100C` on `:root`.
 
 ## Licence
 

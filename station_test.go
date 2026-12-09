@@ -640,9 +640,9 @@ func TestPaletteMatchesTokensAndIsDarkOnly(t *testing.T) {
 	case !bytes.Equal(tokens, site):
 		t.Fatal("web/piggy/tokens.css differs from the site's generated sheet; run apps/station/build.sh")
 	}
-	block := regexp.MustCompile(`(?s)\[data-theme="phosphene"\] \{(.*?)\n\}`).FindSubmatch(tokens)
+	block := regexp.MustCompile(`(?s)\[data-theme="aether"\] \{(.*?)\n\}`).FindSubmatch(tokens)
 	if block == nil {
-		t.Fatal("no phosphene block in tokens")
+		t.Fatal("no aether block in tokens")
 	}
 	tok := func(name string) string {
 		m := regexp.MustCompile(`--piggy-` + name + `:\s*([^;]+);`).FindSubmatch(block[1])
@@ -665,8 +665,8 @@ func TestPaletteMatchesTokensAndIsDarkOnly(t *testing.T) {
 			t.Errorf("--%s = %q, tokens say %s = %q", name, m, tok2, tok(tok2))
 		}
 	}
-	if !bytes.Contains(root[1], []byte("--bg: #04080c;")) {
-		t.Error("--bg #04080c missing from :root")
+	if !bytes.Contains(root[1], []byte("--bg: #12100C;")) {
+		t.Error("--bg #12100C missing from :root")
 	}
 	entries, _ := os.ReadDir("web")
 	for _, e := range entries {
